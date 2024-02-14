@@ -1,0 +1,3 @@
+This is a user-friendly web application that enables users to effortlessly generate banner ads based on predefined templates.
+The application is built using [React](https://react.dev/), [TypeScript](https://www.typescriptlang.org/) and [Styled Components](https://styled-components.com/).
+The application provides three banner templates: Instagram Post (500 x 500px), Twitter Header (1500 x 500px), and Story (1080 x 1920px). Users are able to select a template and generate a banner ad based on it.
